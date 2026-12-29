@@ -1,0 +1,2 @@
+Run locally with: python -m pytest -q
+This file is an instruction, not a claimed test result.

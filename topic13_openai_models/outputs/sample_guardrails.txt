@@ -1,0 +1,5 @@
+EXAMPLE / NOT LIVE EXECUTION
+Input validation: rejected empty messages.
+Token budget: request above configured max_tokens rejected.
+Streaming: bounded by configured step limit; stream closed in finally.
+Secret scan: source reads OPENAI_API_KEY from environment; no key value stored.

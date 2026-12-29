@@ -1,0 +1,7 @@
+{
+  "trace_type": "example_not_live",
+  "task": "client_wrapper",
+  "attempt": 1,
+  "status": "example_only",
+  "note": "Illustrative trace; not a real OpenAI API call."
+}

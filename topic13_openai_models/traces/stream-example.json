@@ -1,0 +1,8 @@
+{
+  "trace_type": "example_not_live",
+  "task": "streaming",
+  "chunks_seen": 3,
+  "cancelled": "step_limit",
+  "status": "example_only",
+  "note": "Illustrative trace; not a real OpenAI API stream."
+}

@@ -1,0 +1,8 @@
+{
+  "trace_type": "example_not_live",
+  "task": "model_policy",
+  "input_class": "routine",
+  "selected_model": "gpt-4o-mini",
+  "status": "example_only",
+  "note": "Illustrative policy trace; not a measured benchmark."
+}
